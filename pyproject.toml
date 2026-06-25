@@ -1,0 +1,24 @@
+[project]
+name = "progressor"
+version = "0.1.0"
+description = "A CLI tool to analyze Git repositories and generate evidence of skills."
+authors = [{ name = "Author", email = "author@example.com" }]
+requires-python = ">=3.10"
+dependencies = [
+    "pyyaml>=6.0.1",
+]
+
+[project.scripts]
+progressor = "progressor.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=4.1.0",
+    "mypy>=1.8.0",
+    "types-pyyaml>=6.0.12",
+]

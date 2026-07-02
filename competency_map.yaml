@@ -1,0 +1,27 @@
+# Пример карты компетенций для модуля Progressor
+
+# Навык: Написание автотестов
+testing_skills:
+  file_patterns:
+    - "tests/.*\\.py"
+  content_patterns:
+    - "import pytest"
+
+# Навык: Использование Docker
+docker_usage:
+  file_patterns:
+    - "Dockerfile"
+    - "docker-compose\\.yml"
+
+# Навык: CI/CD (GitHub Actions)
+cicd_github_actions:
+  file_patterns:
+    - "\\.github/workflows/.*\\.yml"
+
+# Навык: Использование менеджера пакетов uv
+uv_package_manager:
+  file_patterns:
+    - "pyproject\\.toml"
+  content_patterns:
+    - "uv "
+    - "hatchling"

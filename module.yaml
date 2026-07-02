@@ -1,0 +1,19 @@
+name: "Progressor"
+version: "0.1.0"
+description: "Repository analyzer that extracts skill evidences based on a competency map."
+inputs:
+  - name: "repository_path"
+    type: "string"
+    description: "Local path to the git repository to analyze"
+  - name: "competency_map"
+    type: "file"
+    format: "yaml"
+    description: "Configuration mapping competencies to regex rules and file patterns"
+outputs:
+  - name: "evidence_report"
+    type: "file"
+    format: "json"
+    description: "Generated JSON file containing evidence and confidence scores"
+success_metrics:
+  - "Test coverage > 80%"
+  - "Execution time < 10 seconds for a medium-sized repository"

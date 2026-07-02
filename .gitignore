@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.coverage
+.venv/
+venv/
+env/
+*.json
+.mypy_cache/
